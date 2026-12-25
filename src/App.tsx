@@ -14,7 +14,6 @@ import {
   Mail,
   Link,
   ArrowUpRight,
-  Download,
   Sparkles,
 } from "lucide-react";
 import "./index.css";
