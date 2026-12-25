@@ -12,7 +12,6 @@ import {
   GraduationCap,
   Code2,
   Mail,
-  Link,
   ArrowUpRight,
   Sparkles,
   Phone,
